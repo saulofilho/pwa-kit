@@ -1,0 +1,496 @@
+{
+  "mesa-de-lata": {
+    "name": "mesa-de-cartas",
+    "skip": ["^(moodboard|tools)/", "^media/(?!icone)", "^package\\.json$"],
+    "pages": ["", "truco/", "paciencia/", "escopa/", "pife/", "buraco/"],
+    "fonts": { "dir": "fonts", "css": "https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Jersey+15&display=swap" }
+  },
+  "burn-in": {
+    "name": "BURN-IN",
+    "skip": ["^(study|tools)/", "^assets/(readme/|og\\.jpg)"],
+    "pages": [""],
+    "fonts": { "dir": "assets/fonts", "css": "https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,600;0,700;1,700&family=Archivo+Black&family=Bowlby+One&family=Krona+One&family=Michroma&family=Righteous&family=Russo+One&family=Space+Mono&display=swap" }
+  },
+  "spectral-relief": {
+    "name": "spectral-relief",
+    "skip": ["^(docs|fm1|m4l|tools)/", "^assets/(readme/|og-image\\.jpg)"],
+    "pages": [""],
+    "fonts": { "dir": "assets/fonts", "css": "https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=IBM+Plex+Mono:wght@400;500&display=swap" }
+  },
+  "big-gloves": {
+    "name": "big-gloves",
+    "skip": ["^(test|tools)/", "^media/", "^package\\.json$"],
+    "pages": [""],
+    "icon": { "ground": "#efe4c6" },
+    "manifest": { "theme": "#18101c", "categories": ["games", "sports"], "display": "fullscreen" }
+  },
+  "big-helmets": {
+    "name": "BIG-HELMETS",
+    "skip": ["^(test|tools)/", "^media/", "^package\\.json$"],
+    "pages": [""],
+    "icon": { "ground": "#3f9a3c" },
+    "manifest": { "theme": "#1b1222", "categories": ["games", "sports"], "display": "fullscreen" }
+  },
+  "big-skates": {
+    "name": "big-skates",
+    "skip": ["^(test|tools)/", "^media/", "^package\\.json$"],
+    "pages": [""],
+    "icon": { "ground": "#1d2ba6" },
+    "manifest": { "theme": "#0b0a14", "categories": ["games", "sports"], "display": "fullscreen" }
+  },
+  "big-sneakers": {
+    "name": "big-sneakers",
+    "skip": ["^(test|tools)/", "^media/", "^package\\.json$"],
+    "pages": [""],
+    "icon": { "ground": "#ffd52e" },
+    "manifest": { "theme": "#17112a", "categories": ["games", "sports"], "display": "fullscreen" }
+  },
+  "big-kneepads": {
+    "name": "megavolley",
+    "skip": ["^(test|tools)/", "^media/", "^package\\.json$", "^icons/ball\\.svg$"],
+    "pages": [""],
+    "icon": { "ground": "#f0641c", "svg": "icons/ball.svg" },
+    "manifest": { "theme": "#17112a", "categories": ["games", "sports"], "display": "fullscreen" }
+  },
+  "match-point": {
+    "name": "MATCH-POINT",
+    "skip": ["^(test|tools)/", "^media/", "^package\\.json$"],
+    "pages": [""],
+    "icon": { "ground": "#12309b", "bleed": true },
+    "manifest": { "theme": "#1c2911", "categories": ["games", "sports"], "display": "fullscreen" }
+  },
+  "bury-me-twice": {
+    "name": "bury-me-twice",
+    "skip": ["^(tests?|tools)/", "^media/", "^package\\.json$"],
+    "pages": [""],
+    "icon": { "ground": "#6d1118", "bleed": true },
+    "manifest": { "theme": "#050306", "categories": ["games"], "display": "fullscreen" }
+  },
+  "house-money": {
+    "name": "HOUSE-MONEY",
+    "skip": ["^(tests?|tools)/", "^media/", "^package\\.json$"],
+    "pages": [""],
+    "icon": { "ground": "#b53120", "bleed": true },
+    "manifest": { "theme": "#000000", "categories": ["games"], "display": "fullscreen" }
+  },
+  "longer-dog": {
+    "name": "LONGER-DOG",
+    "skip": ["^(tests?|tools)/", "^media/", "^package\\.json$"],
+    "pages": [""],
+    "icon": { "ground": "#5a2749", "bleed": true, "align": "left" },
+    "manifest": { "theme": "#27153d", "categories": ["games"], "display": "fullscreen" }
+  },
+  "paper-dog": {
+    "name": "paper-dog",
+    "skip": ["^(tests?|tools)/", "^media/", "^package\\.json$"],
+    "pages": [""],
+    "icon": { "ground": "#e0407c", "bleed": true },
+    "manifest": { "theme": "#350f2b", "categories": ["games"], "display": "fullscreen" }
+  },
+  "nobody-jumped": {
+    "name": "nobody-jumped",
+    "skip": ["^(tests?|tools)/", "^media/", "^package\\.json$"],
+    "pages": [""],
+    "icon": { "ground": [["#1f6fb5", 0], ["#6f9a2c", 10]], "bleed": true, "cells": 12 },
+    "manifest": { "theme": "#120c10", "categories": ["games"], "display": "fullscreen" }
+  },
+  "oss-chess": {
+    "name": "oss-chess",
+    "skip": ["^(tests?|tools)/", "^media/", "^package\\.json$"],
+    "pages": [""],
+    "icon": { "ground": "#9cc4d4" },
+    "manifest": { "theme": "#f4eccc", "categories": ["games"], "display": "fullscreen" }
+  },
+  "the-long-way-home": {
+    "name": "THE-LONG-WAY-HOME",
+    "skip": ["^(tests?|tools)/", "^media/(?!icon|apple)", "^package\\.json$"],
+    "pages": [""],
+    "icon": { "ground": "#e4503c", "png": "media/apple-touch-icon.png", "cells": 36, "cover": true },
+    "manifest": { "theme": "#e4503c", "categories": ["games"], "display": "fullscreen" }
+  },
+  "fox-three": {
+    "name": "f14",
+    "skip": ["^(tests?|tools)/", "^media/", "^package\\.json$"],
+    "pages": [""],
+    "icon": { "ground": [["#1c2f5c", 0], ["#e8a08c", 8], ["#123a5e", 10]], "bleed": true },
+    "manifest": { "theme": "#0a0a0e", "categories": ["games"], "display": "fullscreen" }
+  },
+  "tilt": {
+    "dir": "cold-case-fm1",
+    "root": "docs/tilt",
+    "name": "cold-case-fm1/tilt",
+    "skip": ["^package\\.json$", "^img/", "^js/record\\.js$"],
+    "extra": ["../the-files/engine/draw.js", "../the-files/engine/sets.js", "../the-files/engine/band.js", "../cold-deck/js/pix.js", "../cold-deck/js/glyphs.js", "../img/favicon.png", "../type/fonts/precinct.woff", "../type/fonts/marquee.woff"],
+    "pages": [""],
+    "icon": { "ground": "#0b0b0c", "png": "img/thumb.png", "crop": [30, 4, 64], "cells": 64, "cover": true },
+    "manifest": { "theme": "#0b0b0c", "categories": ["games"], "display": "fullscreen", "name": "TILT" }
+  },
+  "cold-deck": {
+    "dir": "cold-case-fm1",
+    "root": "docs/cold-deck",
+    "name": "cold-case-fm1/cold-deck",
+    "skip": ["^package\\.json$"],
+    "extra": ["../vendor/cellframe/cellframe.css", "../vendor/cellframe/cellframe.js", "../vendor/cellframe/themes.css", "../img/favicon.png", "../type/fonts/precinct.woff", "../type/fonts/marquee.woff"],
+    "pages": ["play/", "", "sheet/"],
+    "icon": { "ground": "#0b0b0c", "png": "img/thumb.png", "cells": 120 },
+    "manifest": { "theme": "#0b0b0c", "categories": ["games", "cards"], "display": "fullscreen", "name": "COLD DECK" }
+  },
+  "the-files": {
+    "dir": "cold-case-fm1",
+    "root": "docs/the-files",
+    "name": "cold-case-fm1/the-files",
+    "skip": ["^(editor|proto|tools)/", "^index\\.html$", "^engine/check\\.js$", "^icons/icon\\.svg$"],
+    "pages": ["play/"],
+    "fonts": { "dir": "fonts", "css": "https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&display=swap" },
+    "icon": { "ground": "#0b0b0c", "svg": "icons/icon.svg" },
+    "manifest": { "theme": "#0b0b0c", "categories": ["games"], "display": "fullscreen", "text": "A noir puzzle: eight cold cases told in scenes out of order. Put each night back together by ear." }
+  },
+  "the-chase": {
+    "dir": "cold-case-fm1",
+    "root": "docs/the-chase",
+    "name": "cold-case-fm1/the-chase",
+    "skip": ["^icons/icon\\.svg$"],
+    "extra": ["../img/favicon.png"],
+    "pages": [""],
+    "fonts": { "dir": "fonts", "css": "https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&display=swap" },
+    "icon": { "ground": "#0b0b0c", "svg": "icons/icon.svg" },
+    "manifest": { "theme": "#0b0b0c", "categories": ["games"], "display": "fullscreen", "name": "THE CHASE", "text": "A noir driving game: the road bends at every chord change, and you turn on the beat." }
+  },
+  "sour-squares": {
+    "root": "docs",
+    "name": "SOUR-SQUARES",
+    "skip": ["^(moodboard|img)/"],
+    "pages": [""],
+    "icon": { "ground": "#000000", "cells": 20, "bleed": true },
+    "manifest": { "theme": "#000000", "categories": ["music"] }
+  },
+  "16k-of-air": {
+    "root": "docs",
+    "name": "16k-of-air",
+    "skip": ["^img/"],
+    "pages": [""],
+    "icon": { "ground": "#0d1114", "bleed": true },
+    "manifest": { "theme": "#6d7f80", "orientation": "landscape", "categories": ["music"] }
+  },
+  "oscilloscope": {
+    "name": "Oscilloscope",
+    "skip": ["^(docs|test|tools)/", "^package\\.json$"],
+    "pages": [""],
+    "icon": { "ground": "#47727f", "svg": "icons/icon.svg", "bleed": true, "cells": 32 },
+    "manifest": { "theme": "#47727f", "categories": ["music"] }
+  },
+  "synth-desk": {
+    "name": "synth-desk",
+    "skip": ["^(docs|test|tools|research)/", "^package\\.json$", "^assets/(share|icon-512)\\.png$"],
+    "pages": [""],
+    "fonts": { "dir": "assets/fonts", "css": "https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,300..900&family=Big+Shoulders+Display:wght@700;800;900&family=IBM+Plex+Mono:wght@400;500&display=swap" },
+    "icon": { "ground": "#26282D", "svg": "assets/icon.svg", "cells": 32, "bleed": true },
+    "manifest": { "theme": "#26282D", "categories": ["music"] }
+  },
+  "sound-proof": {
+    "name": "SOUND-PROOF",
+    "skip": ["^docs/"],
+    "pages": [""],
+    "icon": { "ground": "#050612", "svg": "icons/icon.svg", "bleed": true },
+    "manifest": { "theme": "#050612", "categories": ["music"] }
+  },
+  "reading-frame": {
+    "name": "reading-frame",
+    "skip": ["^(test|media)/", "^package\\.json$"],
+    "pages": [""],
+    "icon": { "ground": "#bdd0da", "cells": 32, "bleed": true },
+    "manifest": { "theme": "#eef3f3", "categories": ["music"] }
+  },
+  "runout": {
+    "name": "disco-noise",
+    "skip": ["^moodboard\\.html$"],
+    "pages": [""],
+    "fonts": { "dir": "fonts", "css": "https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&family=Instrument+Sans:wght@400;600&family=Reenie+Beanie&display=swap" },
+    "icon": { "ground": "#93c7ab", "svg": "icons/icon.svg" },
+    "manifest": { "theme": "#93c7ab", "categories": ["music"] }
+  },
+  "night-shift": {
+    "name": "NIGHT-SHIFT",
+    "skip": ["^(moodboard|tools)/", "^media/(?!icon)", "^package\\.json$"],
+    "pages": [""],
+    "icon": { "ground": "#080b0d", "png": "media/icon.png", "crop": [4, 76, 96], "cells": 48, "cover": true },
+    "manifest": { "theme": "#080b0d", "categories": ["music"] }
+  },
+  "acid-engineer": {
+    "root": "docs",
+    "name": "acid-engineer",
+    "skip": ["^(share|proposal-fest|moodboard|paper)/", "^img/share\\.png$"],
+    "pages": ["play/", "", "how/"],
+    "fonts": {
+      "dir": "fonts",
+      "sets": {
+        "archivo": "https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Space+Mono:wght@400;700&display=swap",
+        "c64": "https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap",
+        "matrix": "https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap",
+        "dos": "https://fonts.googleapis.com/css2?family=VT323&display=swap",
+        "cyber": "https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Share+Tech+Mono&display=swap",
+        "plex": "https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500;700&display=swap",
+        "courier": "https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap",
+        "ega": "https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=VT323&display=swap",
+        "caipora": "https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..700&family=IBM+Plex+Mono:wght@400;500;700&display=swap"
+      }
+    },
+    "icon": { "ground": "#00C8FF" },
+    "manifest": { "theme": "#1C1236", "categories": ["music"], "name": "ACID ENGINEER" }
+  },
+  "ascii": {
+    "name": "ascii",
+    "skip": ["^(icon-512|apple-touch-icon)\\.png$"],
+    "pages": ["", "text/", "marble/", "drip/"],
+    "icon": { "ground": "#111111", "png": "icon-512.png", "cells": 512, "cover": true },
+    "manifest": { "theme": "#f1d3d3", "categories": ["graphics"], "name": "ASCII///LAB" }
+  },
+  "raster-gif": {
+    "name": "raster-gif",
+    "skip": ["^(looks/|og\\.png|apple-touch)"],
+    "pages": [""],
+    "fonts": { "dir": "fonts", "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&display=swap" },
+    "icon": { "ground": "#000000", "bleed": true, "mask": "full" },
+    "manifest": { "theme": "#efeadf", "categories": ["graphics"], "name": "RASTER GIF" }
+  },
+  "relic-dither": {
+    "name": "relic-dither",
+    "skip": ["^study/", "^assets/(readme/|og)"],
+    "pages": [""],
+    "icon": { "ground": "#181614", "png": "assets/apple-touch-icon.png", "cells": 16 },
+    "manifest": { "theme": "#ece4d2", "categories": ["graphics"], "name": "RELIC_DITHER" }
+  },
+  "wrong-bits": {
+    "name": "wrong-bits",
+    "skip": ["^docs/"],
+    "pages": [""],
+    "icon": { "ground": "#b9bcbb", "svg": "icons/icon.svg", "bleed": true },
+    "manifest": { "theme": "#b9bcbb", "categories": ["graphics"], "name": "WRONG BITS" }
+  },
+  "stage-select": {
+    "absent": ["samples/"],
+    "name": "stage-select",
+    "skip": ["^(test|tools|samples)/", "^docs/(?!fighting-lake)", "^(og|apple-touch-icon|icon-512)\\.png$", "^package\\.json$"],
+    "pages": ["", "guide/", "studies/", "studies/beach-base/", "studies/fern-hollow/", "studies/landing/", "studies/moss-tower/"],
+    "fonts": { "dir": "fonts", "css": "https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Work+Sans:wght@400;600&display=swap" },
+    "icon": { "ground": "#170f1f", "svg": "icon.svg", "bleed": true, "mask": "full" },
+    "manifest": { "theme": "#170f1f", "categories": ["graphics"] }
+  },
+  "generation-loss": {
+    "root": "docs",
+    "name": "generation-loss",
+    "skip": ["^moodboard/", "^og\\.png$"],
+    "pages": ["studio/", ""],
+    "fonts": { "dir": "fonts", "css": "https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Narrow:wght@500;700&family=Courier+Prime:wght@400;700&family=IBM+Plex+Mono:wght@400;600&family=Inter+Tight:wght@400;600;800&family=Permanent+Marker&display=swap" },
+    "icon": { "ground": "#0b0b0b", "cells": 32, "bleed": true },
+    "manifest": { "theme": "#0b0b0b", "categories": ["graphics", "photo"], "name": "GENERATION LOSS" }
+  },
+  "scryer": {
+    "name": "scryer",
+    "skip": ["^docs/", "^apple-touch"],
+    "pages": [""],
+    "icon": { "ground": "#08080b", "bleed": true },
+    "manifest": { "theme": "#08080b", "categories": ["music", "graphics"], "name": "SCRYER" }
+  },
+  "chrome-bleed": {
+    "name": "chrome-bleed",
+    "skip": ["^(og|apple-touch-icon)\\.png$"],
+    "pages": [""],
+    "icon": { "ground": "#000000", "cells": 32, "bleed": true },
+    "manifest": { "theme": "#000000", "categories": ["graphics"] }
+  },
+  "spare-parts": {
+    "name": "spare-parts",
+    "skip": ["^tools/", "^assets/(readme/|og)"],
+    "pages": [""],
+    "fonts": { "dir": "fonts", "css": "https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&family=JetBrains+Mono:wght@400;700;800&display=swap" },
+    "icon": { "ground": "#ebe8df", "svg": "assets/icon.svg", "cells": 28 },
+    "manifest": { "theme": "#ebe8df", "categories": ["graphics"], "name": "SPARE PARTS" }
+  },
+  "high-water": {
+    "name": "high-water",
+    "skip": ["^test/", "^package\\.json$"],
+    "pages": [""],
+    "icon": { "ground": "#f6e2bd", "bleed": true },
+    "manifest": { "theme": "#14212e", "categories": ["games", "graphics"] }
+  },
+  "filtro-ega-dither": {
+    "name": "filtro-ega-dither",
+    "skip": ["\\.py$"],
+    "pages": [""],
+    "icon": { "ground": "#000000", "bleed": true, "mask": "full" },
+    "manifest": { "theme": "#f6f6f5", "categories": ["photo", "graphics"] }
+  },
+  "agar": {
+    "name": "AGAR",
+    "skip": ["^tools/", "^assets/(readme/|og|icon-180|icon-512)"],
+    "pages": [""],
+    "fonts": { "dir": "fonts", "css": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500&family=Space+Mono&display=swap" },
+    "icon": { "ground": "#ebe9e1", "svg": "assets/icon.svg", "cells": 48 },
+    "manifest": { "theme": "#ebe9e1", "categories": ["graphics"], "name": "AGAR" }
+  },
+  "dither-flora": {
+    "name": "flora",
+    "skip": ["^tools/", "^assets/(?!icon\\.svg|icon-32)"],
+    "pages": [""],
+    "icon": { "ground": "#ebe9df", "svg": "assets/icon.svg", "cells": 32 },
+    "manifest": { "theme": "#ebe9df", "categories": ["graphics"], "name": "DITHER FLORA" }
+  },
+  "misprint": {
+    "name": "MISPRINT",
+    "skip": ["^tools/", "^assets/(readme/|og|icon-180|icon-512)"],
+    "pages": [""],
+    "fonts": { "dir": "fonts", "css": "https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;600&display=swap" },
+    "icon": { "ground": "#ece9df", "svg": "assets/icon.svg", "cells": 40 },
+    "manifest": { "theme": "#ece9df", "categories": ["graphics"], "name": "MISPRINT" }
+  },
+  "selvage": {
+    "name": "SELVAGE",
+    "skip": ["^(tools|assets)/", "^package\\.json$"],
+    "pages": [""],
+    "icon": { "ground": "#ffffff", "svg": "icons/icon.svg", "cells": 7 },
+    "manifest": { "theme": "#ffffff", "categories": ["graphics"], "name": "SELVAGE" }
+  },
+  "pore": {
+    "name": "PORE",
+    "skip": ["^tools/", "^assets/(?!icon-32)"],
+    "pages": [""],
+    "icon": { "ground": "#0b0b0b", "png": "assets/icon-512.png", "cells": 512, "cover": true },
+    "manifest": { "theme": "#0b0b0b", "categories": ["graphics"], "name": "PORE" }
+  },
+  "holotype": {
+    "name": "holotype",
+    "skip": ["^tools/", "^assets/(readme/|og|icon-180|icon-512)"],
+    "pages": [""],
+    "icon": { "ground": "#1d3b8f", "svg": "assets/icon.svg", "cells": 47, "bleed": true },
+    "manifest": { "theme": "#1a1612", "categories": ["games", "graphics"], "name": "HOLOTYPE" }
+  },
+  "globo-de-mesa": {
+    "name": "hello-world",
+    "skip": [],
+    "pages": [""],
+    "icon": { "ground": "#4c2417", "svg": "icons/icon.svg", "cells": 8 },
+    "manifest": { "theme": "#4c2417", "text": "A pixel-art desk globe with the real day, night and time zones.", "categories": ["education", "utilities"] }
+  },
+  "web-galaxy": {
+    "name": "WEB-GALAXY",
+    "skip": ["^(media|test|tools)/", "^package\\.json$"],
+    "pages": [""],
+    "icon": { "ground": "#000000", "bleed": true },
+    "manifest": { "theme": "#000000", "categories": ["education", "games"] }
+  },
+  "globo-fotos": {
+    "name": "YOU-WERE-HERE",
+    "skip": ["^(tests|tools)/", "^relay\\.mjs$", "^assets/(share|apple)"],
+    "pages": [""],
+    "icon": { "ground": "#1c2a94", "png": "assets/icon.png", "cells": 32, "cover": true },
+    "manifest": { "theme": "#1c2a94", "categories": ["photo", "travel"] }
+  },
+  "lagerstatte": {
+    "root": "docs",
+    "name": "LAGERSTATTE",
+    "skip": ["^(paper|img)/", "^(og|apple-touch-icon)\\.png$"],
+    "pages": ["app/", ""],
+    "icon": { "ground": [["#2b3125", 0], ["#6c6c5c", 3], ["#2b3125", 4], ["#e6dcc2", 12], ["#ff5e1a", 14], ["#2b3125", 15]], "svg": "icon.svg", "bleed": true },
+    "manifest": { "theme": "#2b3125", "categories": ["education", "games"], "name": "LAGERSTÄTTE" }
+  },
+  "back-to-1985": {
+    "name": "back-to-1985",
+    "skip": ["^(media|moodboard)/", "^package\\.json$", "^tests?/"],
+    "pages": [""],
+    "icon": { "ground": "#0000aa", "bleed": true },
+    "manifest": { "theme": "#000000", "categories": ["entertainment"] }
+  },
+  "hello-1984": {
+    "name": "hello-1984",
+    "skip": ["^(media|moodboard)/", "^package\\.json$", "^tests?/"],
+    "pages": [""],
+    "icon": { "ground": "#b9cf59", "bleed": true },
+    "manifest": { "theme": "#b9cf59", "categories": ["entertainment"] }
+  },
+  "untitled-1": {
+    "name": "UNTITLED-1",
+    "skip": ["^(media|moodboard)/", "^package\\.json$", "^tests?/"],
+    "pages": [""],
+    "icon": { "ground": "#6e6e6e", "cells": 32 },
+    "manifest": { "theme": "#6e6e6e", "categories": ["graphics", "photo"] }
+  },
+  "128-kbps": {
+    "name": "128-kbps",
+    "skip": ["^(media|moodboard)/", "^package\\.json$", "^tests?/"],
+    "pages": [""],
+    "icon": { "ground": "#1c262b" },
+    "manifest": { "theme": "#1c262b", "categories": ["music"] }
+  },
+  "coaster": {
+    "name": "burning-rom",
+    "skip": ["^(media|moodboard)/", "^package\\.json$", "^tests?/"],
+    "pages": [""],
+    "icon": { "ground": "#0b0916", "cells": 32 },
+    "manifest": { "theme": "#0b0916", "categories": ["entertainment"] }
+  },
+  "idle-reef": {
+    "name": "idle-reef",
+    "skip": ["^(media|moodboard)/", "^package\\.json$", "^tests?/"],
+    "pages": [""],
+    "icon": { "ground": "#000000", "bleed": true, "mask": "full" },
+    "manifest": { "theme": "#008080", "categories": ["entertainment"] }
+  },
+  "press-f1": {
+    "name": "press-f1",
+    "skip": ["^(media|moodboard)/", "^package\\.json$", "^tests?/"],
+    "pages": [""],
+    "icon": { "ground": "#000000", "bleed": true },
+    "manifest": { "theme": "#070707", "categories": ["entertainment"] }
+  },
+  "germinate-c64": {
+    "pieces": true,
+    "root": "docs",
+    "name": "germinate-c64",
+    "skip": ["^(paper|moodboard|roms)/", "^(share|apple-touch-icon)\\.png$"],
+    "pages": [""],
+    "icon": { "ground": "#352879", "bleed": true },
+    "manifest": { "theme": "#352879", "categories": ["music", "entertainment"] }
+  },
+  "labpad": {
+    "name": "labpad",
+    "skip": ["^test/", "^media/(?!bvl\\.svg)", "^package\\.json$"],
+    "pages": [""],
+    "fonts": { "dir": "fonts", "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" },
+    "icon": { "ground": "#d9d9d5" },
+    "manifest": { "theme": "#d9d9d5", "categories": ["entertainment"] }
+  },
+  "learn-to-fly": {
+    "name": "learn-to-fly",
+    "skip": ["^(test|tools)/", "^media/(?!chart\\.png)", "^package\\.json$"],
+    "pages": [""],
+    "icon": { "ground": "#46535f", "bleed": true },
+    "manifest": { "theme": "#46535f", "categories": ["education", "games"] }
+  },
+  "faceplate": {
+    "name": "faceplate",
+    "skip": ["^test/", "^assets/(?!icon\\.svg|fonts/)", "^package\\.json$"],
+    "pages": [""],
+    "fonts": { "dir": "assets/fonts", "css": "https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800;900&family=Londrina+Solid:wght@400;900&family=Jost:wght@600&display=swap" },
+    "icon": { "ground": "#17181b", "svg": "assets/icon.svg", "cells": 64, "bleed": true },
+    "manifest": { "theme": "#17181b", "categories": ["music", "education"], "name": "FACEPLATE" }
+  },
+  "game-paradise": {
+    "pieces": true,
+    "name": "game-paradise",
+    "skip": ["^tools/", "^img/(readme/|share)", "^package\\.json$"],
+    "pages": [""],
+    "fonts": { "dir": "fonts", "css": "https://fonts.googleapis.com/css2?family=Archivo:wght@400;700;800&display=swap" },
+    "icon": { "ground": "#2854b8", "svg": "img/icon.svg" },
+    "manifest": { "theme": "#2854b8", "categories": ["games", "entertainment"], "name": "GAME PARADISE" }
+  },
+  "estante": {
+    "name": "my-library",
+    "skip": ["^(tools|moodboard|papers)/", "^img/(readme/|share)", "^package\\.json$", "^img/pages/"],
+    "lazy": "/img/pages/.+\\.webp$",
+    "pages": [""],
+    "fonts": { "dir": "fonts", "css": "https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap" },
+    "icon": { "ground": "#1d0f0a", "svg": "img/icon.svg", "bleed": true, "mask": "full" },
+    "manifest": { "theme": "#3a1c10", "categories": ["books", "education"], "name": "Estante" }
+  }
+}
